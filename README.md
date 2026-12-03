@@ -68,10 +68,18 @@ Both notebooks only use `prediction_results.csv`, which is included in the repos
 
 ## Phase II: What Did the Model Learn?
 
-**Pairs switch roles:** AI-aided pair = Zahra Piriyam, Rawan Arafa · Human-only pair = Syeda Nusraht Khaledur, Selvasubramanian Sivagirinathan.
+## Pairs switch roles
+
+| AI-aided pair (Group A) | Human-only pair (Group B) |
+|---|---|
+| Zahra Piriyam, Rawan Arafa | Syeda Nusraht Khaledur, Selvasubramanian Sivagirinathan |
 
 **Shared direction:** same model (Logistic Regression), same data, same main question — *why does the model rely so strongly on glucose, and why does it miss diabetic patients?* — continuing from the Phase I finding that glucose drives both false alarms and missed diabetics. Each pair chooses its own techniques.
 
-**Data note:** the Phase II AI-aided analysis uses all 768 patients with 5-fold cross-validation (each patient explained by a model that never saw them), with the same preprocessing and model settings as `model-training.ipynb`. The neural network is a comparison model only; Logistic Regression remains the main model.
+**Group A (AI-aided):** `phase2-ai-group.ipynb` — SHAP, KNN, LIME, model variants, a neural network (comparison model only) and synthetic what-if patients. Uses all 768 patients with 5-fold cross-validation (each patient explained by a model that never saw them), with the same preprocessing and model settings as `model-training.ipynb`.
+- Interactive explorer: [`phase2_explorer.html`](phase2_explorer.html) (download and open in a browser)
+- AI record: [`ai-interactions/phase2_ai_record.md`](ai-interactions/phase2_ai_record.md)
 
-**Run:** `pip install -r requirements.txt`, then run `phase2-ai-group.ipynb` (Run All) and `python build_explorer.py`.
+**Group B (human-only):** *notebook to be added*
+
+**Run:** `pip install -r requirements.txt`, then run the notebooks (Run All). `python build_explorer.py` rebuilds the explorer.
