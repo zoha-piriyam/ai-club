@@ -1,8 +1,11 @@
 # Phase II â€” GenAI Interaction Record (AI-aided pair)
 
-**Pair:** Zahra Piriyam (K12239026), Rawan Arafa (K12453713)
-**Assistant:** Claude (Anthropic).
-**Scope:** Phase II, *What did the model learn?* 
+***Pair:*** Zahra Piriyam (K12239026), Rawan Arafa (K12453713)
+
+***Assistant:*** Claude (Anthropic).
+
+***Scope:*** Phase II, *What did the model learn?* 
+
 ---
 
 ## 1. Overview: where GenAI entered our pipeline
@@ -80,19 +83,3 @@ We map our AI use onto the AI-enabled visualization workflow from Lecture 06 (BÃ
 | Generated illustrations (Data2Image) | **Rejected** | Decorative, no analytical value |
 
 ---
-
-## 4. Failure patterns observed
-
-1. **A library default silently changed results.** SHAP's `LinearExplainer` subsampled the background to 100 rows. After we fixed it, the baseline and the cluster sizes changed. The code ran without errors in both versions.
-2. **AI expectations were wrong as often as right.** Three of the first six hypotheses were contradicted by the data. AI predictions about *findings* are hypotheses, not results.
-3. **Averages hid the real pattern.** The heatmap suggested "no push" for missed diabetics; the scatter showed two opposite groups cancelling out.
-4. **Comparing techniques was framed too simply at first.** SHAP and LIME were first treated as two answers to one question; they answer different questions.
-5. **A fixed training length over-fitted** the neural network. Only the training and validation curves revealed it.
-6. **A visual encoding exaggerated noise.** Per-neuron standardisation made an almost inactive neuron look like the strongest signal.
-7. **Confident but unsupported interpretation.** A fresh LLM read our chart's encoding correctly but added causes and fixes the chart cannot show ("It looks sexy but it's wrong", Lecture 06). Details: `phase2_interpretation_experiment.md`.
-8. **First chart renders had overlapping labels.** These were only caught by looking at the images.
-
----
-
-
-
