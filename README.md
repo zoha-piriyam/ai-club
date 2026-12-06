@@ -108,3 +108,7 @@ Error groups are mutually exclusive: confident misses are assigned first. The mi
 Hypothetical glucose changes describe the model boundary, not medical recommendations or causal effects.
 
 **Run:** `pip install -r requirements.txt`, then run the notebooks (Run All). `python build_explorer.py` rebuilds the explorer.
+
+## Final Presentation
+
+[Watch our final presentation video](https://drive.google.com/file/d/1AYvUIvPFPZj2W-59NdBXl8VUMTOPxvvw/view)
