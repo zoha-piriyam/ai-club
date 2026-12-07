@@ -46,6 +46,7 @@ We will analyze model predictions using visualizations of prediction outcomes, f
 | `phase1-ai-group.ipynb`                                               | Phase I analysis – AI-aided pair (Group B)                                                                                               |
 | `ai-interactions/phase1_ai_record.md`                                 | GenAI interaction record (Phase I)                                                                                                       |
 | `ai_reflection_midpoint.md`                                           | Midpoint reflection on GenAI usage                                                                                                       |
+| `ai_reflection_final.md`                                              | final reflection                                                                                                       |
 | `diabetes.csv`                                                        | Original Pima Indians Diabetes dataset (768 records)                                                                                     |
 | `phase2-ai-group.ipynb`                                               | Phase II analysis – AI-aided pair (Zahra, Rawan): SHAP, KNN, LIME, model variants, neural network, synthetic what-if patients            |
 | `phase2_figures/`                                                     | Phase II figures (PNG), interactive Fig 3 (HTML) and `explorer_data.json`                                                                |
