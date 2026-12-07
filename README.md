@@ -72,7 +72,7 @@ We analyzed model predictions using visualizations of prediction outcomes, featu
 
 **Group A (AI-aided):** `phase2-ai-group.ipynb` — SHAP, KNN, LIME, model variants, a neural network (comparison model only) and synthetic what-if patients. Uses all 768 patients with 5-fold cross-validation (each patient explained by a model that never saw them), with the same preprocessing and model settings as `model-training.ipynb`.
 
-- Interactive explorer: [`phase2_explorer.html`](phase2_explorer.html) (download and open in a browser)
+- Interactive explorer (live demo): [Open in browser](https://zoha-piriyam.github.io/ai-club/phase2_explorer.html) · source file: [`phase2_explorer.html`](phase2_explorer.html)
 - AI record: [`ai-interactions/phase2_ai_record.md`](ai-interactions/phase2_ai_record.md)
 
 **Group B (assigned human-only pair):** [`phase2-human-group.ipynb`](phase2-human-group.ipynb) — investigates the saved Logistic Regression model using the same 154 test records as Phase I.
@@ -117,7 +117,7 @@ Hypothetical glucose changes describe the model boundary, not medical recommenda
 
 All required files are included in the repository. `data-preprocessing.ipynb` and `model-training.ipynb` do not need to be run again.
 
-3. Interactive explorer: download `phase2_explorer.html` and open it in a browser (works offline). To rebuild it, run `python build_explorer.py`.
+3. Interactive explorer: open the [live demo](https://zoha-piriyam.github.io/ai-club/phase2_explorer.html), or download `phase2_explorer.html` and open it in a browser (works offline). To rebuild it, run `python build_explorer.py`.
 
 ## Final Presentation
 
