@@ -28,12 +28,12 @@ Lowering the cutoff from 0.50 to 0.40 caught eight more positive cases but added
 
 ## Comparison with Group A
 
-Group A split the same test records into two equal halves by pregnancy count. The higher pregnancy half had 13 false alarms among 42 negative records (31.0%), compared with 5 of 58 (8.6%) in the lower half. The table uses the counts printed by Group A's code.
+Group A split the same test records into two equal halves by pregnancy count. The higher pregnancy half had 13 false alarms among 39 negative records (33.3%), compared with 5 of 61 (8.2%) in the lower half. The table uses the counts printed by Group A's code.
 
 | Glucose range | Higher pregnancy half | Lower pregnancy half |
 | ------------- | --------------------: | -------------------: |
 | Above 140     |        7 of 8 (87.5%) |       5 of 7 (71.4%) |
-| 140 or below  |       6 of 34 (17.6%) |         0 of 51 (0%) |
+| 140 or below  |       6 of 31 (19.4%) |         0 of 54 (0%) |
 
 Both groups found that false alarms were common at higher glucose levels. Group A also found six false alarms at glucose 140 or below in the higher pregnancy half and identified six missed positive cases with scores below 0.20. Group B showed how errors varied across glucose, BMI, and age, and measured what happened when we changed the prediction threshold. Some of these groups were small, so the results are specific to this test set.
 
