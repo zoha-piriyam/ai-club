@@ -49,6 +49,7 @@ We will analyze model predictions using visualizations of prediction outcomes, f
 | `ai_reflection_final.md`                                              | final reflection                                                                                                       |
 | `diabetes.csv`                                                        | Original Pima Indians Diabetes dataset (768 records)                                                                                     |
 | `phase2-ai-group.ipynb`                                               | Phase II analysis – AI-aided pair (Zahra, Rawan): SHAP, KNN, LIME, model variants, neural network, synthetic what-if patients            |
+| `phase2-human-group.ipynb`                                            | Phase II analysis – human-only pair (Syeda, Selvasubramanian): coefficients and odds ratios, exact log-odds contributions by error group, PCA + nearest neighbours, LIME comparison, glucose counterfactuals                                              |
 | `phase2_figures/`                                                     | Phase II figures (PNG), interactive Fig 3 (HTML) and `explorer_data.json`                                                                |
 | `phase2_explorer.html`                                                | Interactive explorer (linked views, patient card, onboarding help) – open in any browser, works offline                                  |
 | `build_explorer.py`                                                   | Rebuilds `phase2_explorer.html` from `phase2_figures/explorer_data.json`                                                                 |
@@ -58,16 +59,6 @@ We will analyze model predictions using visualizations of prediction outcomes, f
 | `requirements.txt`                                                    | Python packages                                                                                                                          |
 | `team-info.json`, `workload.json`                                     | Team members and workload                                                                                                                |
 
-## How to Run
-
-Required packages: `pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn` (version 1.7.2 to load the saved model).
-
-Open and run either Phase I notebook:
-
-- `phase1-human-group.ipynb`
-- `phase1-ai-group.ipynb`
-
-Both notebooks only use `prediction_results.csv`, which is included in the repository.
 
 ## Phase II: What Did the Model Learn?
 
@@ -108,7 +99,25 @@ Error groups are mutually exclusive: confident misses are assigned first. The mi
 
 Hypothetical glucose changes describe the model boundary, not medical recommendations or causal effects.
 
-**Run:** `pip install -r requirements.txt`, then run the notebooks (Run All). `python build_explorer.py` rebuilds the explorer.
+
+## How to Run
+
+1. Install the packages (scikit-learn must be version 1.7.2 to load the saved model):
+
+   pip install -r requirements.txt
+
+2. Open a notebook and run all cells (Kernel → Restart & Run All):
+
+| Notebook | Phase | Pair | Uses |
+| --- | --- | --- | --- |
+| `phase1-human-group.ipynb` | I | Human-only (Group A) | `prediction_results.csv` |
+| `phase1-ai-group.ipynb` | I | AI-aided (Group B) | `prediction_results.csv` |
+| `phase2-human-group.ipynb` | II | Human-only (Group B) | saved model, imputer, scaler and test split |
+| `phase2-ai-group.ipynb` | II | AI-aided (Group A) | `diabetes.csv` and the saved model settings |
+
+All required files are included in the repository. `data-preprocessing.ipynb` and `model-training.ipynb` do not need to be run again.
+
+3. Interactive explorer: download `phase2_explorer.html` and open it in a browser (works offline). To rebuild it, run `python build_explorer.py`.
 
 ## Final Presentation
 
