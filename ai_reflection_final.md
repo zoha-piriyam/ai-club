@@ -122,7 +122,7 @@ Also: read library warnings, not only errors; look at the rendered charts; and r
 **Speed vs. verification:**
 - With AI, the Phase II analysis (12 figures, three techniques, a second model and an explorer) took a few days. A large share of that time went into verification: rerunning, fixing defaults, and correcting misleading encodings.
 - Without AI, Group A needed about one day for Phase I Steps 1–6, mostly spent deciding how to split and show the data. Group B's Phase II notebook was committed on 4 December and revised on 5 December.
-- *[Group B: add one or two sentences on your Phase II experience — time spent and main difficulties.]*
+- Phase II Group B, took roughly 6 hours to complete: 4 hours for core error analysis, log-odds breakdowns, and graph interpretation, followed by 2 hours for Matplotlib styling, validating plot insights, and formatting the summary table. Along the way, we had to resolve path mismatches with our saved .joblib files, manually verify summary metrics against notebook outputs to fix minor discrepancies, and trim down overly complicated plotting code.
 
 ---
 
