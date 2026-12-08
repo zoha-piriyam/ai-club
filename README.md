@@ -35,34 +35,31 @@ We analyzed model predictions using visualizations of prediction outcomes, featu
 
 ## Repository Structure
 
-| File                                                                  | Description                                                                                                                              |
-| --------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| `data-preprocessing.ipynb`                                            | Loads the dataset, creates a stratified 80/20 train/test split (`random_state=42`) and saves the split files                             |
-| `X_train.xls`, `X_test.xls`, `y_train.xls`, `y_test.xls`              | Train/test split (CSV content)                                                                                                           |
-| `model-training.ipynb`                                                | Trains Logistic Regression (C=1.0, solver=lbfgs, max_iter=1000, random_state=42), evaluates it on the test set and saves the predictions |
-| `logistic_regression_model.joblib`, `imputer.joblib`, `scaler.joblib` | Saved model, imputer and scaler                                                                                                          |
-| `prediction_results.csv`                                              | 154 test records: input features, actual outcome, predicted label, probability                                                           |
-| `phase1-human-group.ipynb`                                            | Phase I analysis – human-only pair (Group A)                                                                                             |
-| `phase1-ai-group.ipynb`                                               | Phase I analysis – AI-aided pair (Group B)                                                                                               |
-| `ai-interactions/phase1_ai_record.md`                                 | GenAI interaction record (Phase I)                                                                                                       |
-| `ai_reflection_midpoint.md`                                           | Midpoint reflection on GenAI usage                                                                                                       |
-| `ai_reflection_final.md`                                              | Final reflection on GenAI use (Phase I + II, both pairs)                                                                                 |
-| `diabetes.csv`                                                        | Original Pima Indians Diabetes dataset (768 records)                                                                                     |
-| `phase2-ai-group.ipynb`                                               | Phase II analysis – AI-aided pair (Zahra, Rawan): SHAP, KNN, LIME, model variants, neural network, synthetic what-if patients            |
-| `phase2-human-group.ipynb`                                            | Phase II analysis – human-only pair (Syeda, Selvasubramanian): coefficients and odds ratios, exact log-odds contributions by error group, PCA + nearest neighbours, LIME comparison, glucose counterfactuals                                              |
-| `phase2_figures/`                                                     | Phase II figures (PNG), interactive Fig 3 (HTML) and `explorer_data.json`                                                                |
-| `phase2_explorer.html`                                                | Interactive explorer (linked views, patient card, onboarding help) – open in any browser, works offline                                  |
-| `build_explorer.py`                                                   | Rebuilds `phase2_explorer.html` from `phase2_figures/explorer_data.json`                                                                 |
-| `ai-interactions/phase2_ai_record.md`                                 | GenAI interaction record (Phase II, AI-aided pair)                                                                                       |
-| `ai-interactions/phase2_interpretation_experiment.md`                 | AI4Vis experiment: can an LLM interpret our main chart?                                                                                  |
-| `reflection/`                                                         | AI workflow map for the reflection (after Bühler et al., Lecture 06)                                                                     |
-| `requirements.txt`                                                    | Python packages                                                                                                                          |
-| `team-info.json`, `workload.json`                                     | Team members and workload                                                                                                                |
-
-
+| File                                                                  | Description                                                                                                                                                                                                  |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `data-preprocessing.ipynb`                                            | Loads the dataset, creates a stratified 80/20 train/test split (`random_state=42`) and saves the split files                                                                                                 |
+| `X_train.xls`, `X_test.xls`, `y_train.xls`, `y_test.xls`              | Train/test split (CSV content)                                                                                                                                                                               |
+| `model-training.ipynb`                                                | Trains Logistic Regression (C=1.0, solver=lbfgs, max_iter=1000, random_state=42), evaluates it on the test set and saves the predictions                                                                     |
+| `logistic_regression_model.joblib`, `imputer.joblib`, `scaler.joblib` | Saved model, imputer and scaler                                                                                                                                                                              |
+| `prediction_results.csv`                                              | 154 test records: input features, actual outcome, predicted label, probability                                                                                                                               |
+| `phase1-human-group.ipynb`                                            | Phase I analysis – human-only pair (Group A)                                                                                                                                                                 |
+| `phase1-ai-group.ipynb`                                               | Phase I analysis – AI-aided pair (Group B)                                                                                                                                                                   |
+| `ai-interactions/phase1_ai_record.md`                                 | GenAI interaction record (Phase I)                                                                                                                                                                           |
+| `ai_reflection_midpoint.md`                                           | Midpoint reflection on GenAI usage                                                                                                                                                                           |
+| `ai_reflection_final.md`                                              | Final reflection on GenAI use (Phase I + II, both pairs)                                                                                                                                                     |
+| `diabetes.csv`                                                        | Original Pima Indians Diabetes dataset (768 records)                                                                                                                                                         |
+| `phase2-ai-group.ipynb`                                               | Phase II analysis – AI-aided pair (Zahra, Rawan): SHAP, KNN, LIME, model variants, neural network, synthetic what-if patients                                                                                |
+| `phase2-human-group.ipynb`                                            | Phase II analysis – human-only pair (Syeda, Selvasubramanian): coefficients and odds ratios, exact log-odds contributions by error group, PCA + nearest neighbours, LIME comparison, glucose counterfactuals |
+| `phase2_figures/`                                                     | Phase II figures (PNG), interactive Fig 3 (HTML) and `explorer_data.json`                                                                                                                                    |
+| `phase2_explorer.html`                                                | Interactive explorer (linked views, patient card, onboarding help) – open in any browser, works offline                                                                                                      |
+| `build_explorer.py`                                                   | Rebuilds `phase2_explorer.html` from `phase2_figures/explorer_data.json`                                                                                                                                     |
+| `ai-interactions/phase2_ai_record.md`                                 | GenAI interaction record (Phase II, AI-aided pair)                                                                                                                                                           |
+| `ai-interactions/phase2_interpretation_experiment.md`                 | AI4Vis experiment: can an LLM interpret our main chart?                                                                                                                                                      |
+| `reflection/`                                                         | AI workflow map for the reflection (after Bühler et al., Lecture 06)                                                                                                                                         |
+| `requirements.txt`                                                    | Python packages                                                                                                                                                                                              |
+| `team-info.json`, `workload.json`                                     | Team members and workload                                                                                                                                                                                    |
 
 **Note(clearation):** After the midpoint, we just re-ran `phase1-human-group.ipynb` from a clean state (stable sorting) and corrected the numbers in its observations and in `ai_reflection_midpoint.md` to match the outputs. The findings did not change.
-
 
 ## Phase II: What Did the Model Learn?
 
@@ -103,7 +100,6 @@ Error groups are mutually exclusive: confident misses are assigned first. The mi
 
 Hypothetical glucose changes describe the model boundary, not medical recommendations or causal effects.
 
-
 ## How to Run
 
 1. Install the packages (scikit-learn must be version 1.7.2 to load the saved model):
@@ -112,12 +108,12 @@ Hypothetical glucose changes describe the model boundary, not medical recommenda
 
 2. Open a notebook and run all cells (Kernel → Restart & Run All):
 
-| Notebook | Phase | Pair | Uses |
-| --- | --- | --- | --- |
-| `phase1-human-group.ipynb` | I | Human-only (Group A) | `prediction_results.csv` |
-| `phase1-ai-group.ipynb` | I | AI-aided (Group B) | `prediction_results.csv` |
-| `phase2-human-group.ipynb` | II | Human-only (Group B) | saved model, imputer, scaler and test split |
-| `phase2-ai-group.ipynb` | II | AI-aided (Group A) | `diabetes.csv` and the saved model settings |
+| Notebook                   | Phase | Pair                 | Uses                                        |
+| -------------------------- | ----- | -------------------- | ------------------------------------------- |
+| `phase1-human-group.ipynb` | I     | Human-only (Group A) | `prediction_results.csv`                    |
+| `phase1-ai-group.ipynb`    | I     | AI-aided (Group B)   | `prediction_results.csv`                    |
+| `phase2-human-group.ipynb` | II    | Human-only (Group B) | saved model, imputer, scaler and test split |
+| `phase2-ai-group.ipynb`    | II    | AI-aided (Group A)   | `diabetes.csv` and the saved model settings |
 
 All required files are included in the repository. `data-preprocessing.ipynb` and `model-training.ipynb` do not need to be run again.
 
@@ -125,4 +121,4 @@ All required files are included in the repository. `data-preprocessing.ipynb` an
 
 ## Final Presentation
 
-[Watch our final presentation video](https://drive.google.com/file/d/1jAaDq4UvMO0ZCGrEoKuwmSOOZTz-TAqG/view?usp=drive_link)
+[Watch our final presentation video](https://drive.google.com/file/d/16YqLgnn4bLJEgfDGT7_TaxqX0CTuJDYv/view?usp=drive_link)
