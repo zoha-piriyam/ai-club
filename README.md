@@ -111,4 +111,4 @@ Hypothetical glucose changes describe the model boundary, not medical recommenda
 
 ## Final Presentation
 
-[Watch our final presentation video](https://drive.google.com/file/d/1AYvUIvPFPZj2W-59NdBXl8VUMTOPxvvw/view)
+[Watch our final presentation video](https://drive.google.com/file/d/1jAaDq4UvMO0ZCGrEoKuwmSOOZTz-TAqG/view?usp=drive_link)
