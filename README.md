@@ -60,6 +60,10 @@ We analyzed model predictions using visualizations of prediction outcomes, featu
 | `team-info.json`, `workload.json`                                     | Team members and workload                                                                                                                |
 
 
+
+**Note(clearation):** After the midpoint, we just re-ran `phase1-human-group.ipynb` from a clean state (stable sorting) and corrected the numbers in its observations and in `ai_reflection_midpoint.md` to match the outputs. The findings did not change.
+
+
 ## Phase II: What Did the Model Learn?
 
 ## Pairs switch roles
